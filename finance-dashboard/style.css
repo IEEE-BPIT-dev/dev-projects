@@ -1,0 +1,153 @@
+/* Theme Variables */
+:root {
+    --nav-bg-start: rgb(162, 178, 159);
+    --nav-bg-end: rgb(121, 135, 119);
+    --nav-color: black;
+    --logo-color: black;
+    --body-bg: white;
+    --month-bg-start: rgb(246, 240, 215);
+    --month-bg-end: rgb(189, 210, 182);
+    --month-color: black;
+    --box-bg: rgb(189, 210, 182);
+    --box-color: rgb(85, 96, 83);
+    --input-bg: white;
+    --input-color: black;
+    --table-bg: rgb(189, 210, 182);
+    --table-color: black;
+  }
+  
+  [data-theme="dark"] {
+    --nav-bg-start: rgb(30, 40, 30);
+    --nav-bg-end: rgb(20, 28, 20);
+    --nav-color: rgb(200, 220, 195);
+    --logo-color: rgb(180, 210, 175);
+    --body-bg: rgb(18, 22, 18);
+    --month-bg-start: rgb(40, 50, 38);
+    --month-bg-end: rgb(35, 48, 33);
+    --month-color: rgb(200, 220, 195);
+    --box-bg: rgb(40, 55, 38);
+    --box-color: rgb(180, 210, 175);
+    --input-bg: rgb(30, 40, 28);
+    --input-color: rgb(220, 235, 215);
+    --table-bg: rgb(40, 55, 38);
+    --table-color: rgb(200, 220, 195);
+  }
+  
+  /* Base */
+  body {
+    background: var(--body-bg);
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+  
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(to right, var(--nav-bg-start), var(--nav-bg-end));
+    color: var(--nav-color);
+    align-items: center;
+    padding: 20px;
+    margin: 20px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .image img {
+    display: flex;
+    justify-content: space-between;
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin: 0px;
+    padding: 0px;
+  }
+  
+  .logo {
+    color: var(--logo-color);
+    font-size: large;
+    font-style: italic;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    cursor: pointer;
+    color: var(--nav-color);
+  }
+  
+  .nav-links :hover {
+    color: rgb(54, 50, 50);
+  }
+  #themeToggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+  }
+  
+  #month {
+    display: flex;
+    justify-content: center;
+    font-family: "Bebas Neue", sans-serif;
+    margin: 20px;
+    background: linear-gradient(to right, var(--month-bg-start), var(--month-bg-end));
+    color: var(--month-color);
+    padding: 10px;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+  .summary {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    margin: 20px;
+    gap: 15px;
+  }
+  
+  .box {
+    flex: 1;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    background: var(--box-bg);
+    color: var(--box-color);
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+  
+  .label {
+    font-size: 30px;
+  }
+  
+  input {
+    padding: 10px;
+    font-size: 16px;
+    margin-top: 5px;
+    background: var(--input-bg);
+    color: var(--input-color);
+    border: 1px solid var(--box-color);
+    border-radius: 4px;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+  
+  table {
+    width: calc(100% - 40px);
+    margin: 20px;
+    border-collapse: collapse;
+    background: var(--table-bg);
+    color: var(--table-color);
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+  
+  table th, table td {
+    padding: 12px;
+    border: 1px solid var(--box-color);
+    text-align: center;
+  }
+  
+  table th {
+    background: var(--nav-bg-end);
+    color: var(--nav-color);
+  }
