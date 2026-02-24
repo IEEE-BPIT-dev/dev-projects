@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Noto+Sans+Devanagari:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sekuya&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body data-theme="light">
+  <nav class="nav">
+    <div class="logo">Finance Tracker</div>
+    <ul class="nav-links">
+      <li>Dashboard</li>
+      <li>Transactions</li>
+      <li>Reports</li>
+      <li class="image">
+        <button id="themeToggle">
+          <img id="themeIcon" src="icons/lightMode.png" />
+        </button>
+      </li>
+    </ul>
+  </nav>
+    <div class="Dashboard">
+        <h1><span id="month"></span></h1>
+        <div class="summary">
+
+            <div class="box">
+              <h2 class="label">Income</h2>
+              <input type="number" id="income" placeholder="Enter income">
+            </div>
+          
+            <div class="box">
+              <h2 class="label">Expense</h2>
+              <input type="number" id="expense" placeholder="Enter expense">
+            </div>
+          
+            <div class="box">
+              <h2 class="label">Left to Spend</h2>
+              <input type="number" id="left" readonly>
+            </div>
+          </div>
+          <table class="Cash Flow">
+            <tr>
+              <th>Category</th>
+              <th>Expected</th>
+              <th>Actual</th>
+              <th>Difference</th>
+            </tr>
+            <tr>
+              <td>
+                <input type="text" class="Category">
+              </td>
+              <td>
+                <input type="number" class="Expected">
+              </td>
+              <td>
+                <input type="number" class="Actual">
+              </td>
+              <td>
+                <input type="number" class="Difference">
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <input type="text" class="Category">
+              </td>
+              <td>
+                <input type="number" class="Expected">
+              </td>
+              <td>
+                <input type="number" class="Actual">
+              </td>
+              <td>
+                <input type="number" class="Difference">
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <input type="text" class="Category">
+              </td>
+              <td>
+                <input type="number" class="Expected">
+              </td>
+              <td>
+                <input type="number" class="Actual">
+              </td>
+              <td>
+                <input type="number" class="Difference">
+              </td>
+            </tr>
+            <tr>
+            
+            </tr>
+          </table>
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
