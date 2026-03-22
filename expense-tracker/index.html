@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Expense Tracker</h1>
+
+    <div id="expense-form">
+        <form>
+            <label for="amount"> Amount: </label>
+
+            <input type="text" placeholder="Enter amount " id="amount" />
+            <br /><br />
+           
+
+            <label for="desc">Description:</label>
+
+            <input type="text" placeholder="enter description" id="desc" />
+
+            <br /><br />
+            <label for="dropdown">Category:</label>
+<select id="dropdown">
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+            <br> <br> 
+
+<button id="addtrans">Add Transaction</button>
+        </form>
+    </div>
+
+<div id="balancesection">
+
+    <h2 id=" balance"> Total-Balance: $0.00</h2>
+<p id="income"> Income: $0.00</p>
+<p id="expense"> Expenses: $0.00</p>
+
+</div>
+
+<div id ="trans-sec">
+  <h3>Transactions</h3>
+  <ul id="transaction-list"></ul>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
